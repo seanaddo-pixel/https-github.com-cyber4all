@@ -1,4 +1,4 @@
-# Cyber4All Agent
+# Cyber4All System
 
 AI-powered, context-aware cybersecurity decision support system. It gives users preventive and detective security guidance at the moment risk shows up during everyday digital activities.
 
